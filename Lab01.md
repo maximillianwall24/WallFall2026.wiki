@@ -1,1 +1,1 @@
-Will be adding tech journal for Lab 1, currently have it mostly on paper and will get around to finishing it on github soon, just don't have the mental ability to transfer my own handwriting over to github.
+Will be adding tech journal for Lab 1, currently have it mostly on paper and will get around to finishing it on github soon, just don't have the mental ability to transfer my own handwriting over to github right now.
